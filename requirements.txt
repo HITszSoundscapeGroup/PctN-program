@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+scipy
+librosa
+soundfile
+pillow
+pandas
+tqdm
